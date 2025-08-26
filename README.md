@@ -39,7 +39,7 @@ If you have any questions or suggestions, don’t hesitate to reach out. 🚀
 
 ## 📫 Connect With Me
 - 📧 Email: **ritikgupta192002@gmail.com**  
-- 💼 LinkedIn: [Ritik Gupta](https://www.linkedin.com/in/ritikgupta/)  
+- 💼 LinkedIn: [Ritik Gupta](https://www.linkedin.com/in/ritik-gupta-b35b37249/)  
 - 💻 GitHub: [ritik3326](https://github.com/ritik3326)  
 
 ---
